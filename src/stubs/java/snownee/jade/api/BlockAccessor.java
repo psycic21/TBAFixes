@@ -1,0 +1,1 @@
+package snownee.jade.api; import net.minecraft.world.level.block.entity.BlockEntity; public interface BlockAccessor extends Accessor<Object> { BlockEntity getBlockEntity(); }

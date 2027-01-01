@@ -1,0 +1,73 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="tbafixes"
+version="1.0.0"
+displayName="TBA Pack Fixes"
+authors="TBA"
+description='''Small pack fix mod for TBA Neoforge 26.1.2:
+- Guards Thaumaturge mana pod tinting against Distant Horizons TintWithoutLevelOverrider.
+- Splits Thaumaturgic Exploration Jade plugin into separate server/client providers (restoring Bound Jar and Soul Brazier tooltips).
+- Adds a valid static Botania soils hook for Omni Pots.
+- Provides fallback item models for 21 missing sgearmetalworks molten gem buckets.'''
+
+[[mixins]]
+config="tbafixes.mixins.json"
+
+[[dependencies.tbafixes]]
+    modId="neoforge"
+    type="required"
+    versionRange="[26.1.2.100,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.tbafixes]]
+    modId="minecraft"
+    type="required"
+    versionRange="[26.1.2]"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.tbafixes]]
+    modId="thaumaturge"
+    type="optional"
+    versionRange="[0,)"
+    ordering="AFTER"
+    side="CLIENT"
+
+[[dependencies.tbafixes]]
+    modId="thaumaturgicexploration"
+    type="optional"
+    versionRange="[0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.tbafixes]]
+    modId="jade"
+    type="optional"
+    versionRange="[0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.tbafixes]]
+    modId="botania"
+    type="optional"
+    versionRange="[0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.tbafixes]]
+    modId="omnipots"
+    type="optional"
+    versionRange="[0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.tbafixes]]
+    modId="sgearmetalworks"
+    type="optional"
+    versionRange="[0,)"
+    ordering="AFTER"
+    side="CLIENT"

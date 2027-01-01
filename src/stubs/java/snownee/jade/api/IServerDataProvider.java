@@ -1,0 +1,1 @@
+package snownee.jade.api; import net.minecraft.nbt.CompoundTag; public interface IServerDataProvider<T extends Accessor<?>> extends IJadeProvider { default void appendServerData(CompoundTag data, T accessor) {} }

@@ -1,0 +1,1 @@
+package snownee.jade.api; public interface IWailaCommonRegistration { void registerBlockDataProvider(IServerDataProvider<?> provider, Class<?> blockEntity); }

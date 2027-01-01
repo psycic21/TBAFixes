@@ -1,0 +1,16 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.tba.fixes.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "TXJadePluginMixin",
+    "OmniPotsBotaniaMixin"
+  ],
+  "client": [
+    "ManaPodTintMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

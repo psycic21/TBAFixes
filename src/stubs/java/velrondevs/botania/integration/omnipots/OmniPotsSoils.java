@@ -1,0 +1,1 @@
+package velrondevs.botania.integration.omnipots; public final class OmniPotsSoils { public static boolean isBotaniaSoil(net.minecraft.world.item.ItemStack stack) { return false; } }

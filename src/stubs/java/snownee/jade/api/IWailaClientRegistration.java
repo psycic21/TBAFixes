@@ -1,0 +1,1 @@
+package snownee.jade.api; public interface IWailaClientRegistration { void registerBlockComponent(IComponentProvider<?> provider, Class<?> block); }
